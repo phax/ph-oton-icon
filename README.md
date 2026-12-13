@@ -96,6 +96,10 @@ redistributed under their respective upstream licenses (see the `LICENSE`,
 
 ## News and noteworthy
 
+v1.0.3 - work in progress
+* Requires at least ph-commons 12.9.2
+* Added a version class with the constants `BUILD_VERSION` and `BUILD_TIMESTAMP` to every icon module, read from the build-time generated `<artifactId>-version.properties` of that module: `CPhotonIconFontAwesome4Version`, `CPhotonIconFontAwesome5Version`, `CPhotonIconFontAwesome6Version`, `CPhotonIconMaterialDesignVersion` and `CPhotonIconBootstrapVersion`
+
 v1.0.2 - 2026-11-14
 * Added the BOM artifact `ph-oton-icon-bom` that manages the versions of all icon modules
 * Importing `ph-commons-bom` and `ph-oton-bom` instead of the respective parent POMs

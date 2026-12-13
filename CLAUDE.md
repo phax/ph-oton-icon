@@ -39,6 +39,8 @@ Bundled fonts/CSS live on the classpath under `external/<library>/<version>/...`
 
 Module POMs specify no dependency versions — they come from BOM imports in the root POM. Move the whole stack by bumping `ph-commons.version` and `ph-oton.version` properties there.
 
+Every icon module exposes its own version at runtime via a `CPhotonIcon<Module>Version` class in its root package (e.g. `com.helger.photon.icon.fontawesome6.CPhotonIconFontAwesome6Version.BUILD_VERSION` and `BUILD_TIMESTAMP`), read via ph-commons `BuildVersionInfo.readFromClassPath` from the Maven-filtered `src/main/resources/<artifactId>-version.properties` of that module. The icon modules are independent of each other, so each one has its own class. Each module POM filters `*.properties` resources only.
+
 ## Git
 
 Changes are committed directly to `main` (no PR required). Do not commit or push unless asked.
